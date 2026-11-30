@@ -1,2 +1,2 @@
-# YOUXI 2.0 — 词汇雨
-Static HTML/CSS/JS. Upload all six files to repository root. Vercel preset Other; no build/install command, output directory `.`. Vocabulary is in vocab.js; contextual sample questions in context.js. Progress and mistakes are local to each browser. Speech uses device/browser voices, not bundled audio. Level 3 currently uses a small contextual question bank (fill-in and dialogue), not full vocabulary coverage.
+# YOUXI V3.0
+Static website: upload index.html, style.css, app.js, vocab.js, context.js and the entire audio/ directory to repository root. No build required. Audio is offline eSpeak Mandarin synthetic speech; pronunciation should be reviewed by a Chinese teacher. 15 lessons, 20 contextual tasks per lesson (some share sentence material). Device testing remains future work. Pinyin uses numeric tones. Level 2 uses Hanzi prompts to avoid ambiguous Vietnamese-to-Pinyin prompts. Local progress and mistakes are stored in browser.
